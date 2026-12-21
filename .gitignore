@@ -1,0 +1,18 @@
+﻿# python
+--pycache--
+*.py[cod]
+.venv
+venv/
+.pytest_cache/
+# node.js
+node_modules/
+dist/
+.next/
+npm-debug.log*
+# secrets & environment
+.env
+.env.local
+# editor & OS
+.vscode/
+.DS_Store
+Thumbs.db
